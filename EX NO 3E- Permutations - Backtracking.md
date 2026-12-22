@@ -19,8 +19,8 @@ For example:
 ```
 /*
 Program to implement Reverse a String
-Developed by: Gajalakshmi V
-Register Number: 212223040047
+Developed by: HARINI N
+Register Number: 212223040057
 */
 
 import java.util.*;
